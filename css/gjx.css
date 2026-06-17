@@ -41,8 +41,8 @@ html {
 }
 
 /*.navbar-default {
-    background-image: -webkit-linear-gradient(top, #ffffff 0%, #dfdfdf 100%);
-    background-image: linear-gradient(to bottom, #ffffff 0%, #dfdfdf 100%);
+    background-image: -webkit-linear-gradient(top, #f1f2e5 0%, #dfdfdf 100%);
+    background-image: linear-gradient(to bottom, #f1f2e5 0%, #dfdfdf 100%);
 }
 */
 /* Bootstrap 5 navbar styling */
@@ -70,10 +70,10 @@ bg-primary:hover{background-color:#b00}
 
 .navbar .nav > li.dropdown.open.active > a:hover, 
 .navbar .nav > li.dropdown.open > a {
-    color: #fff;
+    color: #f1f2e5;
     /* background-color: #297ACC; */
     background-color:#b00;
-    border-color: #fff;
+    border-color: #f1f2e5;
 }
 
 .navbar .navbar-nav .open .dropdown-menu > li > a:hover,
@@ -81,7 +81,7 @@ bg-primary:hover{background-color:#b00}
 .navbar .navbar-nav .open .dropdown-menu > .active > a,
 .navbar .navbar-nav .open .dropdown-menu > .active > a:hover,
 .navbar .navbar-nav .open .dropdown-menu > .active > a:focus {
-  color: #fff !important;
+  color: #f1f2e5 !important;
   /* background-color: #428bca !important; */
   background-color: #666 ;
 }
@@ -91,10 +91,10 @@ bg-primary:hover{background-color:#b00}
 }
 
 .dropdown-menu li>a:hover {
-    color: #fff;
+    color: #f1f2e5;
     /* background-color: #297ACC; */
     background-color:#b00;
-    border-color: #fff;
+    border-color: #f1f2e5;
 }
 
 .footer {
@@ -421,14 +421,14 @@ h4 {
 }
 /* primary = pdf */
 .pub-button.primary {
-  background-color: #b00;
+  /* background-color: #b00; */
   border-color: #b00;
-  color: #fff;
+  color: #b00;
 }
 .pub-button.primary:hover {
-  background-color: #800000;
-  border-color: #800000;
-  color: #fff;
+  background-color: #b00;
+  border-color: #b00;
+  color: #f1f2e5;
 }
 /* secondary = code */
 .pub-button.secondary {
@@ -437,7 +437,7 @@ h4 {
 }
 .pub-button.secondary:hover {
   background-color: #b00;
-  color: #fff;
+  color: #f1f2e5;
 }
 /* text buttons */
 .pub-button.text {
@@ -445,8 +445,8 @@ h4 {
   color: #495057;
 }
 .pub-button.text:hover {
-  border-color: #f09228;
-  color: #f09228;
+  border-color: #ff770f;
+  color: #ff770f;
 }
 .pub-toggle {
   font-size: 0.8rem;
