@@ -233,7 +233,7 @@ h4 {
     }
     
     .d-flex.flex-wrap.gap-2 {
-        justify-content: center;
+        justify-content: flex-start;   /* phones: buttons line up with the left-aligned text above */
     }
     
     .img-fluid {
