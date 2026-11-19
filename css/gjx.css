@@ -45,20 +45,20 @@ html {
     background-image: linear-gradient(to bottom, #f1f2e5 0%, #dfdfdf 100%);
 }
 */
-/* Bootstrap 5 navbar styling */
+/* Bootstrap 5 navbar styling: midnight blue brand and links, blue hover */
 .navbar-brand {
-    color: #800000 !important;
+    color: #0B2545 !important;
     font-weight: 700;
 }
 
 .navbar-nav .nav-link {
-    color: #800000 !important;
+    color: #0B2545 !important;
     font-weight: 500;
     transition: all 0.3s ease;
 }
 
 .navbar-nav .nav-link:hover {
-    color: #f09228 !important;
+    color: #0d6efd !important;
     transform: translateY(-1px);
 }
 
@@ -113,27 +113,29 @@ bg-primary:hover{background-color:#b00}
   max-height: 80%;
 }
 
-/* Academic red color scheme */
+/* Plain links: same color as surrounding text, blue on hover */
 a {
-  /*b00;*/
-  color: #b00;
+  color: inherit;
   transition: color 0.3s ease;
   text-decoration: none;
 }
 
 a:hover, a:focus {
-  color: #f09228;
+  color: #0d6efd;
 }
 
 /* Button styling to match academic theme */
+/* Header buttons (Scholar, Github, ...): plain gray outline, midnight blue fill + white text on hover */
 .btn-outline-primary {
-    border-color: #b00;
-    color: #b00;
-}
-
-.btn-outline-primary:hover {
-    background-color: #b00;
-    border-color: #b00;
+    --bs-btn-color: #212529;
+    --bs-btn-border-color: #ced4da;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #0B2545;
+    --bs-btn-hover-border-color: #0B2545;
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #0B2545;
+    --bs-btn-active-border-color: #0B2545;
+    --bs-btn-focus-shadow-rgb: 11, 37, 69;
 }
 
 /* Card and modern elements */
@@ -388,7 +390,7 @@ h4 {
 }
 .pub-venue {
   font-size: 0.85rem;
-  color: #800000;
+  color: #1F4E79;   /* academic blue, a step brighter than the midnight-blue navbar */
   line-height: 1.35;
   font-weight: 500;
 }
@@ -421,32 +423,32 @@ h4 {
 }
 /* primary = pdf */
 .pub-button.primary {
-  /* background-color: #b00; */
-  border-color: #b00;
-  color: #b00;
+  border-color: #0B2545;
+  color: #0B2545;
 }
 .pub-button.primary:hover {
-  background-color: #b00;
-  border-color: #b00;
-  color: #f1f2e5;
+  background-color: #0B2545;
+  border-color: #0B2545;
+  color: #ffffff;
 }
 /* secondary = code */
 .pub-button.secondary {
-  border-color: #b00;
-  color: #b00;
+  border-color: #0B2545;
+  color: #0B2545;
 }
 .pub-button.secondary:hover {
-  background-color: #b00;
-  color: #f1f2e5;
+  background-color: #0B2545;
+  border-color: #0B2545;
+  color: #ffffff;
 }
 /* text buttons */
 .pub-button.text {
-  border-color: #dee2e6;
-  color: #495057;
+  border-color: #ced4da;
+  color: #212529;
 }
 .pub-button.text:hover {
-  border-color: #ff770f;
-  color: #ff770f;
+  border-color: #0d6efd;
+  color: #0d6efd;
 }
 .pub-toggle {
   font-size: 0.8rem;
@@ -526,16 +528,17 @@ margin-bottom: 15px;
 .edu-school {
   font-size: 17px;
   font-weight: 600;
+  margin-bottom: 3px;   /* a little space above the small detail lines */
 }
 .edu-school a {
   font-family: "Lato", "Segoe UI", "Calibri", sans-serif;
   font-size: 17px;
   font-weight: 400;
-  color: #800000;
+  color: #0B2545;   /* midnight blue, like the navbar */
   text-decoration: none;
 }
 .edu-school a:hover {
-  color: #f09228;
+  color: #0d6efd;
 }
 .edu-detail {
   font-family: "Lato", "Segoe UI", "Calibri", sans-serif;
@@ -557,3 +560,64 @@ margin-bottom: 15px;
     font-size: 2.4rem;
     font-weight: 500;
 }
+
+/* Always-blue links (header school lines, professor names) */
+a.link-blue,
+a.link-blue:hover,
+a.link-blue:focus {
+  color: #0d6efd;
+}
+
+
+/* Midnight blue links (header school lines), blue on hover */
+a.link-navy {
+  color: #0B2545;
+}
+a.link-navy:hover,
+a.link-navy:focus {
+  color: #0d6efd;
+}
+
+/* Midnight blue plain text (e.g. "M.S. Student in Computer Science") */
+.text-navy {
+  color: #0B2545;
+}
+
+
+/* Teaching Section: same fonts, sizes and colors as Experience (.edu-*) */
+.teach-entry {                /* = .edu-entry */
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+.teach-text {                 /* = .edu-text */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  line-height: 1.2;
+}
+.teach-title {                /* = .edu-school a */
+  font-family: "Lato", "Segoe UI", "Calibri", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  color: #0B2545;   /* midnight blue, same as Experience titles */
+  text-decoration: none;
+  margin-bottom: 3px;   /* same gap as .edu-school */
+}
+.teach-title:hover {
+  color: #0d6efd;   /* linked and unlinked course titles both turn blue */
+}
+.teach-detail {               /* = .edu-detail */
+  font-family: "Lato", "Segoe UI", "Calibri", sans-serif;
+  font-size: 12px;
+  color: #444;
+}
+.teach-time {                 /* = .edu-time */
+  font-family: "Lato", "Segoe UI", "Calibri", sans-serif;
+  font-style: italic;
+  color: #555;
+  white-space: nowrap;
+  margin-left: 15px;
+}
+/* Teaching Section End */
