@@ -222,6 +222,60 @@
             <!-- ===== Paper 1 ===== -->
             <div class="pub-entry">
                 <div class="pub-thumb">
+                <img src="images/papers/whisper/overview.png" alt="paper thumbnail">
+                </div>
+
+                <div class="pub-content">
+                <div class="pub-title">
+                    Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions
+                </div>
+
+                <div class="pub-authors">
+                    Chen Chen<sup>*</sup>, 
+                    <b><u>Jiaxin Gao</u></b><sup>*</sup>, 
+                    Yuxuan Huang, Xueluan Gong, Qian Wang, Kwok-Yan Lam
+                </div>
+
+                <div class="pub-venue">
+                    <em>arXiv Preprint</em>
+                </div>
+
+                <div class="pub-buttons">
+                    <a href="https://arxiv.org/pdf/2612.07057v1" class="pub-button primary" target="_blank" rel="noopener">PDF</a>
+                    <!-- <a href="https://github.com/Xxxxsir/Score-Judge-Bias" class="pub-button secondary" target="_blank" rel="noopener">Code</a>-->
+                    <a href="https://arxiv.org/abs/2612.07057v1" class="pub-button text" target="_blank" rel="noopener">arXiv</a>
+                    <button class="pub-button text" type="button" data-toggle-target="#abs-proto">Abstract</button>
+                    <button class="pub-button text" type="button" data-toggle-target="#bib-proto">BibTeX</button>
+                </div>
+
+                <div id="abs-proto" class="pub-toggle">
+                    <p class="mb-0">
+                    <i>
+                       Large language models (LLMs) are increasingly distributed through public model repositories and external fine-tuning services, introducing substantial security risks from backdoor attacks. Existing backdoor attacks commonly rely on static lexical triggers or dynamic linguistic patterns, which remain susceptible to surface- or feature-level detection and have limited cross-domain applicability. In this paper, we propose WHISPER, the first LLM backdoor attack framework to leverage hidden token-distribution patterns as activation triggers, offering a stealthy alternative to conventional lexical and linguistic triggers. Specifically, WHISPER constructs optimized private vocabulary subsets to establish learnable distributional signals while preserving linguistic quality. We further develop a dual-model trigger encoder that combines semantic transformation and reconstruction with constrained decoding to generate poisoned samples that closely resemble clean data. These samples are subsequently used to establish associations between hidden distributional triggers and attacker-specified outputs in victim LLMs. Extensive experiments across multiple LLMs and diverse classification and generation tasks demonstrate that WHISPER achieves attack success rates of up to 100% while maintaining clean-task performance and general capabilities comparable to those of clean models. Moreover, WHISPER exhibits superior stealthiness over existing attacks, making poisoned samples difficult to distinguish from benign inputs in both linguistic characteristics and hidden representations. WHISPER also demonstrates strong resistance to 6 representative backdoor detection and model purification methods, highlighting the effectiveness and stealthiness of hidden distributional triggers. We will open-source our code upon acceptance.
+                    </i>
+                    </p>
+                </div>
+
+                <div id="bib-proto" class="pub-toggle">
+                    <pre class="pub-bib mb-0">@misc{chen2026whispersringbackdooringllms,
+                            title={Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions}, 
+                            author={Chen Chen and Jiaxin Gao and Yuxuan Huang and Xueluan Gong and Qian Wang and Kwok-Yan Lam},
+                            year={2026},
+                            eprint={2612.07057},
+                            archivePrefix={arXiv},
+                            primaryClass={cs.CL},
+                            url={https://arxiv.org/abs/2612.07057}, 
+                        }
+                    </pre>
+                </div>
+                </div>
+            </div>
+
+            <hr class="pub-divider">
+
+            <!-- ===== Paper 1 ===== -->
+            <div class="pub-entry">
+                <div class="pub-thumb">
                 <img src="images/papers/proto/overview.png" alt="paper thumbnail">
                 </div>
 
@@ -302,9 +356,9 @@
                 </div>
 
                 <div class="pub-buttons">
-                    <a href="https://arxiv.org/pdf/2510.12462" class="pub-button primary" target="_blank" rel="noopener">PDF</a>
+                    <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11536168" class="pub-button primary" target="_blank" rel="noopener">PDF</a>
                     <a href="https://github.com/Xxxxsir/Score-Judge-Bias" class="pub-button secondary" target="_blank" rel="noopener">Code</a>
-                    <a href="https://arxiv.org/abs/2510.12462" class="pub-button text" target="_blank" rel="noopener">arXiv</a>
+                    <a href="https://ieeexplore.ieee.org/document/11536168" class="pub-button text" target="_blank" rel="noopener">arXiv</a>
                     <button class="pub-button text" type="button" data-toggle-target="#abs-llmjudge">Abstract</button>
                     <button class="pub-button text" type="button" data-toggle-target="#bib-llmjudge">BibTeX</button>
                 </div>
